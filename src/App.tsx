@@ -51,7 +51,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#120e24] text-white selection:bg-indigo-500 selection:text-white relative">
+    <div className="min-h-screen bg-[#120e24] text-white selection:bg-indigo-500 selection:text-white relative overflow-x-hidden">
       {/* Global Originkit Snowfall Background */}
       <div className="fixed inset-0 pointer-events-none z-20 overflow-hidden">
         <Snowfall count={160} opacityMin={20} opacityMax={65} />

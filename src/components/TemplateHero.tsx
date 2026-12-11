@@ -43,7 +43,7 @@ export const TemplateHero: React.FC<TemplateHeroProps> = ({
   const translateY = useTransform(springY, [-1, 1], [-10, 10]);
 
   return (
-    <section className="relative w-full h-screen min-h-[680px] max-h-screen overflow-hidden select-none bg-[#120e24] text-white">
+    <section className="relative w-full min-h-screen md:h-screen md:min-h-[680px] md:max-h-screen overflow-hidden select-none bg-[#120e24] text-white">
       {/* Background Dot Matrix Pattern & Purple Ambient Glow */}
       <div
         className="absolute inset-0 pointer-events-none opacity-20"
@@ -96,7 +96,7 @@ export const TemplateHero: React.FC<TemplateHeroProps> = ({
       {/* ========================================================================= */}
       {/* HERO MAIN STAGE: Left Typography + Right Character Illustration           */}
       {/* ========================================================================= */}
-      <div className="relative w-full h-full max-w-7xl mx-auto px-6 sm:px-10 lg:px-14 flex items-center justify-between pt-16">
+      <div className="relative w-full min-h-screen md:h-full max-w-7xl mx-auto px-5 sm:px-10 lg:px-14 flex flex-col md:flex-row items-center justify-center md:justify-between gap-12 md:gap-0 pt-24 pb-10 md:pt-16 md:pb-0">
         {/* Left Side Typography */}
         <div className="relative z-20 w-full max-w-xl space-y-5">
           <div className="space-y-4">
@@ -190,7 +190,7 @@ export const TemplateHero: React.FC<TemplateHeroProps> = ({
         </div>
 
         {/* Right Side: Character Illustration with Speech Bubble & Parallax */}
-        <div className="absolute right-0 sm:right-6 lg:right-12 bottom-0 w-full sm:w-[58%] lg:w-[50%] h-[85%] sm:h-[90%] z-10 flex items-end justify-center pointer-events-none">
+        <div className="relative md:absolute md:right-6 lg:right-12 md:bottom-0 w-full md:w-[50%] md:h-[90%] z-10 flex items-end justify-center pointer-events-none mt-4 md:mt-0">
           <motion.div
             drag
             dragMomentum
