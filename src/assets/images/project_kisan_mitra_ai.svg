@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#07130f"/>
+  <!-- Leaf Vision Scanner -->
+  <rect x="65" y="70" width="350" height="360" rx="16" fill="#0d1f18" stroke="#14532d" stroke-width="2"/>
+  <path d="M240 130 C300 150 320 230 240 310 C160 230 180 150 240 130 Z" fill="#16a34a" fill-opacity="0.35" stroke="#4ade80" stroke-width="3"/>
+  <line x1="240" y1="130" x2="240" y2="310" stroke="#4ade80" stroke-width="2"/>
+  <rect x="135" y="115" width="210" height="215" rx="8" fill="none" stroke="#22c55e" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="240" y="365" fill="#4ade80" font-family="monospace" font-size="13" text-anchor="middle">CROP PATHOLOGY: HEALTHY</text>
+  <!-- Voice Waveform -->
+  <g fill="#4ade80">
+    <rect x="140" y="390" width="6" height="16" rx="3"/><rect x="155" y="382" width="6" height="32" rx="3"/>
+    <rect x="170" y="388" width="6" height="20" rx="3"/><rect x="185" y="378" width="6" height="40" rx="3"/>
+    <rect x="200" y="385" width="6" height="26" rx="3"/><rect x="215" y="390" width="6" height="16" rx="3"/>
+    <rect x="230" y="380" width="6" height="36" rx="3"/><rect x="245" y="386" width="6" height="24" rx="3"/>
+    <rect x="260" y="382" width="6" height="32" rx="3"/><rect x="275" y="388" width="6" height="20" rx="3"/>
+    <rect x="290" y="384" width="6" height="28" rx="3"/><rect x="305" y="390" width="6" height="16" rx="3"/>
+  </g>
+  <!-- Right Advisory Panel -->
+  <rect x="445" y="70" width="290" height="360" rx="16" fill="#0d1f18" stroke="#14532d" stroke-width="2"/>
+  <text x="470" y="112" fill="#f0fdf4" font-family="sans-serif" font-size="20" font-weight="bold">KisanMitra AI</text>
+  <text x="470" y="135" fill="#86efac" font-family="monospace" font-size="12">Voice &amp; Vision Agri-Assistant</text>
+  <rect x="470" y="160" width="240" height="70" rx="10" fill="#143326"/>
+  <text x="488" y="188" fill="#86efac" font-family="monospace" font-size="11">MANDI MARKET PRICE</text>
+  <text x="488" y="214" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="bold">₹2,450 / Quintal</text>
+  <rect x="470" y="248" width="240" height="70" rx="10" fill="#143326"/>
+  <text x="488" y="276" fill="#86efac" font-family="monospace" font-size="11">WEATHER ADVISORY</text>
+  <text x="488" y="302" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold">28°C • Optimal Irrigation</text>
+  <rect x="470" y="340" width="240" height="55" rx="10" fill="#22c55e"/>
+  <text x="590" y="373" fill="#052e16" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">20+ CROPS SUPPORTED</text>
+</svg>

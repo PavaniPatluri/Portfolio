@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#131b2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+  <!-- Scanner Frame -->
+  <rect x="60" y="70" width="400" height="360" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <path d="M90 120 L90 95 L115 95 M430 120 L430 95 L405 95 M90 380 L90 405 L115 405 M430 380 L430 405 L405 405" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Freight Box -->
+  <rect x="160" y="150" width="200" height="170" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Barcode -->
+  <g fill="#e2e8f0">
+    <rect x="195" y="210" width="6" height="60"/><rect x="206" y="210" width="3" height="60"/>
+    <rect x="215" y="210" width="9" height="60"/><rect x="230" y="210" width="4" height="60"/>
+    <rect x="240" y="210" width="8" height="60"/><rect x="255" y="210" width="3" height="60"/>
+    <rect x="264" y="210" width="10" height="60"/><rect x="280" y="210" width="5" height="60"/>
+    <rect x="292" y="210" width="4" height="60"/><rect x="302" y="210" width="8" height="60"/>
+    <rect x="316" y="210" width="5" height="60"/>
+  </g>
+  <line x1="140" y1="240" x2="380" y2="240" stroke="#ef4444" stroke-width="2.5"/>
+  <text x="260" y="135" fill="#38bdf8" font-family="monospace" font-size="13" text-anchor="middle">ZXING BARCODE + VISION MATCH: 99.8%</text>
+  <!-- Right Panel: Manifest -->
+  <rect x="490" y="70" width="250" height="360" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="515" y="110" fill="#f8fafc" font-family="sans-serif" font-size="18" font-weight="bold">ReceiveX Dock</text>
+  <rect x="515" y="130" width="200" height="4" rx="2" fill="url(#accent)"/>
+  <g font-family="monospace" font-size="12">
+    <rect x="515" y="155" width="200" height="50" rx="8" fill="#1e293b"/>
+    <circle cx="535" cy="180" r="8" fill="#22c55e"/>
+    <text x="553" y="176" fill="#f8fafc">SKU-88412-A</text>
+    <text x="553" y="193" fill="#94a3b8">Manifest Verified</text>
+
+    <rect x="515" y="220" width="200" height="50" rx="8" fill="#1e293b"/>
+    <circle cx="535" cy="245" r="8" fill="#22c55e"/>
+    <text x="553" y="241" fill="#f8fafc">Seal Integrity</text>
+    <text x="553" y="258" fill="#94a3b8">0 Damages Flagged</text>
+
+    <rect x="515" y="285" width="200" height="50" rx="8" fill="#1e293b"/>
+    <circle cx="535" cy="310" r="8" fill="#38bdf8"/>
+    <text x="553" y="306" fill="#f8fafc">Cycle Time</text>
+    <text x="553" y="323" fill="#38bdf8">-45% Faster</text>
+  </g>
+  <rect x="515" y="360" width="200" height="42" rx="8" fill="url(#accent)"/>
+  <text x="615" y="386" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">DOCKPROOF APPROVED</text>
+</svg>
