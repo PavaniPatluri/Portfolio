@@ -45,7 +45,7 @@ export const Intro: React.FC<IntroProps> = ({ profile, onExploreProjects, onCont
 
               <p className="text-base sm:text-lg text-white/85 leading-relaxed">
                 <TypeWriter
-                  text="I’m a Software Engineer and Information Technology graduate based in Hyderabad, specializing in AI-driven web applications, GenAI automation tools, and scalable full-stack systems. I love turning complex ideas into fast, reliable, real-world products using React, TypeScript, Python, and modern cloud architectures."
+                  text="I’m a fresh Information Technology graduate and Software Engineer based in Hyderabad, actively looking for full-time Software Engineering and AI Developer opportunities. I specialize in AI-driven web applications, GenAI automation tools, and scalable full-stack systems—turning complex ideas into fast, reliable products with React, TypeScript, Python, and modern cloud architectures."
                   typingSpeed={14}
                   showCursor={false}
                 />
